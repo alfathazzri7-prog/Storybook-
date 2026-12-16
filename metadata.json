@@ -1,0 +1,6 @@
+{
+  "name": "Lentera Pustaka",
+  "description": "Storybook & Visual Consistency Assistant untuk membuat buku cerita anak terstruktur dengan prompt ilustrasi text-to-image yang konsisten sesuai ukuran kertas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
